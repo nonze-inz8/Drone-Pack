@@ -1,0 +1,7 @@
+*.dll
+*.pdf
+res/
+assets/
+renders/
+docs/
+DISCORD_POST.md
